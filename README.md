@@ -23,14 +23,8 @@ To compile and run this project, ensure the following are installed on your Linu
 To build the project, navigate to the project root directory and run:
 
 
-```
-
-```text
-README.md created successfully.
-
 ```bash
 make
-
 ```
 
 **Build Process Details:**
@@ -40,7 +34,6 @@ To clean the generated binaries and credential files, run:
 
 ```bash
 make clean
-
 ```
 
 ## Usage
@@ -53,7 +46,6 @@ To start the chat application in listening mode:
 
 ```bash
 ./build/tls_chat -l <port>
-
 ```
 
 *Example: `./build/tls_chat -l 8080*`
@@ -64,7 +56,6 @@ To connect to a running server instance:
 
 ```bash
 ./build/tls_chat -c <host>:<port>
-
 ```
 
 *Example: `./build/tls_chat -c 127.0.0.1:8080*`
